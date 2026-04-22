@@ -1,0 +1,1 @@
+// esse arquivo serve para guardar a configs em geral como conexão com banco de dados, configuração de middlewares, etc
